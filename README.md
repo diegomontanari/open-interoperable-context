@@ -27,6 +27,17 @@ Think of it as the part of your memory that you share with machines: who you are
 
 <p align="center"><img src="assets/folder.png" alt="The context folder: profile, projects with manifest, state, memory, handoffs and outputs, and history, with who writes each one." width="100%"></p>
 
+For each project, four files do most of the work:
+
+| File | Holds | So the next agent |
+| --- | --- | --- |
+| `manifest.md` | Goal, sources, boundaries | Knows what you want, and what is off limits |
+| `state.md` | Where things stand now | Starts from today, not from zero |
+| `memory.md` | Facts and decisions that stay true | Does not propose again what you rejected |
+| `handoffs/` | One file per session or milestone | Picks up where the last one stopped |
+
+The folder is a map: your code, notes and documents stay where they are, and the manifest points to them. [The protocol](docs/PROTOCOL.md#1-what-lives-where) has the full table.
+
 **Memory keeps its status.** An AI's suggestion, repeated in enough summaries, starts to look like your decision. Here each entry says what it is and where it came from:
 
 ```markdown
@@ -72,6 +83,8 @@ A second brain is where your memory already lives, and the best reason not to ha
 <p align="center"><img src="assets/packets.png" alt="From a second brain, three notes go to Claude and one draft goes to ChatGPT. Everything else stays home." width="100%"></p>
 
 The notes stay where they are. The project's manifest points to the few that matter, and each tool gets a **context packet**: the project, plus only the notes you name.
+
+A packet is one text you can paste into a tool that cannot, or should not, open your folder. It lists everything it includes, so you can check before sending. [More on packets](docs/PROTOCOL.md#3-packets).
 
 ```bash
 python3 oic.py packet ~/context my-talk ~/notes/idea.md ~/notes/story.md ~/notes/data.md
