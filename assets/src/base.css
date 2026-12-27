@@ -1,0 +1,7 @@
+@import "../../node_modules/@fontsource-variable/bricolage-grotesque/index.css";
+:root{--paper:#e4ece2;--ink:#12352b;--soft:#54705f;--rule:#bccbbb;--thread:#f04e23}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+body{font-family:"Bricolage Grotesque Variable",sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+svg{display:block}
+text{font-family:inherit;fill:var(--ink);stroke:none}
+code{font-family:"DejaVu Sans Mono",Menlo,monospace;font-size:.8em}

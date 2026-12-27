@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>body{width:1200px;padding:44px 60px 34px;position:relative}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;font-weight:420;padding:15px 0;font-size:25px;line-height:1.2;vertical-align:baseline;border-bottom:1px solid var(--rule)}
+th,td i{font-style:normal;color:var(--soft);font-size:21px}th{padding-top:0}tr:last-child td{border:0}
+td:first-child,th:first-child{width:390px;padding-left:44px;border-bottom:0;position:relative}.in td:first-child{padding-left:82px}td:last-child{width:280px}
+td:first-child::before{content:"";position:absolute;left:0;top:50%;width:17px;height:17px;margin-top:-9px;border-radius:50%;background:var(--ink);z-index:1}
+td:first-child::after{content:"";position:absolute;left:5px;top:-1px;bottom:-1px;width:7px;background:var(--thread)}
+.in td:first-child::before{background:var(--paper);border:3px solid var(--ink)}</style>
+<table><tr><th>In the folder<th>What it answers<th>Who writes it
+<tr><td><code>AGENTS.md</code><td>Where do I start?<td>You
+<tr><td><code>profile/</code><td>Who are you, and how do you work?<td>You
+<tr><td><code>projects/&lt;id&gt;/</code><td><i>for each project</i><td>
+<tr class="in"><td><code>manifest.md</code><td>What is the goal? What is off limits?<td>You
+<tr class="in"><td><code>state.md</code><td>Where are we now?<td>One agent, when you ask
+<tr class="in"><td><code>memory.md</code><td>What was decided, or rejected?<td>One agent, when you ask
+<tr class="in"><td><code>handoffs/</code><td>What did the last session leave?<td>Every agent, new files only
+<tr class="in"><td><code>outputs/</code><td>What was made?<td>Every agent
+<tr><td><code>history/</code><td>What was actually said?<td>Nobody, once imported
+</table>
