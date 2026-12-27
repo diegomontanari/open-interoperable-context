@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/cover.png" alt="Open Interoperable Context. Change the agent, keep the context." width="100%"></p>
+<p align="center"><img src="assets/cover.png" alt="Open Interoperable Context (for everyone). Change the agent, keep the context." width="100%"></p>
 
 I hit a usage limit in the middle of a project. Another AI was one click away, and it knew nothing: not the goal, not the decisions, not what I had already rejected. The only one who could have briefed it was the one I could no longer talk to.
 
@@ -122,6 +122,8 @@ Fill in `profile/` and the project's `manifest.md`, then open your agent in `~/c
 
 ## Why "open"
 
+<p align="center"><img src="assets/open.png" alt="A signed letter says where to go. Its signature becomes the thread that runs through a folder you can start today." width="100%"></p>
+
 In December 2026 OpenAI, Notion, Microsoft and NVIDIA published the [Interoperable Context letter](https://interoperable-context.org/letter), committing to shared standards for moving context between agents. It is a direction, not yet a format. It also accepts that conversation histories and memories may stay private to each platform.
 
 This project starts from the other end: your files, today, including the history and memory you choose to keep. It builds on what the letter names, [`AGENTS.md`](https://agents.md) for instructions and Agent Skills for [the handoff skill](template/skills/interoperable-context/SKILL.md), and should adopt better standards as they arrive.
@@ -129,6 +131,8 @@ This project starts from the other end: your files, today, including the history
 This is an independent project, not affiliated with the letter or its signatories.
 
 ## Manifesto
+
+<p align="center"><img src="assets/manifesto.png" alt="Rent the intelligence, own the memory. Agents come and go along the thread; your memory stays, and grows." width="100%"></p>
 
 **Memory is part of the mind.** We think with what we have written down. When an AI holds our notes, our decisions and the thread of our work, it holds a piece of how we think. That piece should not come with a subscription.
 
