@@ -4,7 +4,7 @@ I hit a usage limit in the middle of a project. Another AI was one click away, a
 
 It felt like losing a piece of my own memory, because I was. I had been thinking inside something I only rented.
 
-**Open Interoperable Context is a folder of Markdown files, and a short protocol for using it, that lets any agent pick up where the last one stopped.** No account, no server, no required software. The intelligence can be rented. The memory stays yours.
+**Open Interoperable Context lets you switch AI tools without losing your work.** It is a folder of ordinary text files (Markdown) and a few rules for using them. No account, no server, no special software required. The intelligence can be rented. The memory stays yours.
 
 <p align="center"><img src="assets/map.png" alt="Agents you can swap, in the cloud or local, on one side. Sources that stay put on the other. Your context running between them." width="100%"></p>
 
@@ -12,10 +12,10 @@ It felt like losing a piece of my own memory, because I was. I had been thinking
 
 <p align="center"><img src="assets/switch.png" alt="One agent reads the context, works, saves handoffs and hits its limit. The next agent reads the same context and continues." width="100%"></p>
 
-1. **Read.** Every agent enters through the same file and loads only the project at hand.
-2. **Work.** It stays inside the boundaries you wrote, and opens the original sources instead of copies.
-3. **Hand off.** It saves what it made as ordinary files, and a handoff at every milestone, so a sudden limit costs you minutes, not the project.
-4. **Consolidate.** When you ask, one agent merges the open handoffs into the project's memory.
+1. **Read.** The AI reads your instructions and the project you choose.
+2. **Work.** It follows your rules and uses the original files you point it to.
+3. **Hand off.** It saves its work and a short note explaining what is done and what remains. Another AI can continue from there.
+4. **Consolidate.** When you ask, one AI brings those notes together and updates the project's memory.
 
 At every step the AI extends you and does not replace you: it can suggest, but only you decide, and what it leaves behind is plain text you can read and continue without it.
 
@@ -38,7 +38,7 @@ For each project, four files do most of the work:
 
 The folder is a map: your code, notes and documents stay where they are, and the manifest points to them. [The protocol](docs/PROTOCOL.md#1-what-lives-where) has the full table.
 
-**Memory keeps its status.** An AI's suggestion, repeated in enough summaries, starts to look like your decision. Here each entry says what it is and where it came from:
+**A suggestion is not a decision.** Each entry in the memory says what it is and where it came from, so the next AI knows what you actually chose:
 
 ```markdown
 - [decided] 2026-02-10 · Three events per issue, never more (source: Sam)
@@ -59,7 +59,7 @@ Owning your memory means knowing where it is. Nothing here lives in this reposit
 | Code and notes you already have | Where they are now. The folder only points to them |
 | The conversation itself | With the provider, until you export it to `history/` |
 
-**An artifact is not delivered until it is a file.** A page that opens only inside one app goes away with that app. Agents must save a copy that works without them and list it in the handoff. `python3 oic.py check ~/context` reports listed files that are missing, but it cannot notice something an agent never mentioned.
+**Your work should be yours to open.** A page that only opens inside one app is not a finished file you can keep. Agents must save a copy that works without them and list it in the handoff. `python3 oic.py check ~/context` reports listed files that are missing, but it cannot notice something an agent never mentioned.
 
 An agent can save here only if it can open the folder. A web chat can't, so you save its files yourself. And whatever a cloud agent reads still passes through its provider.
 
@@ -82,16 +82,16 @@ A second brain is where your memory already lives, and the best reason not to ha
 
 <p align="center"><img src="assets/packets.png" alt="From a second brain, three notes go to Claude and one draft goes to ChatGPT. Everything else stays home." width="100%"></p>
 
-The notes stay where they are. The project's manifest points to the few that matter, and each tool gets a **context packet**: the project, plus only the notes you name.
+The notes stay where they are. The project's manifest points to the few that matter. Each AI gets a **context packet**: a single text containing your rules, profile, project details, memory, open handoffs and any extra notes you choose to include.
 
-A packet is one text you can paste into a tool that cannot, or should not, open your folder. It lists everything it includes, so you can check before sending. [More on packets](docs/PROTOCOL.md#3-packets).
+You can paste it into a chat without giving the AI access to your folders. The packet lists its contents; read both the list and the text before sending. The helper does not know which information is private. [More on packets](docs/PROTOCOL.md#3-packets).
 
 ```bash
 python3 oic.py packet ~/context my-talk ~/notes/idea.md ~/notes/story.md ~/notes/data.md
 python3 oic.py packet ~/context my-talk ~/notes/draft.md
 ```
 
-The first goes to Claude, which drafts. The second goes to ChatGPT, which criticises the draft without being swayed by the notes behind it. Both answer with a handoff, and you decide what becomes memory. If you run a local model, it can search the notes and suggest which ones to include, and the two thousand stay home. You choose not only which AI to use, but what it gets to know.
+The first goes to Claude to help write a draft. The second goes to ChatGPT for feedback. The original notes are not automatically attached again, but open handoffs or the project's memory may contain summaries of them. For a genuinely independent read, send only the draft and a short brief you have reviewed. Both AIs can return a handoff, and you decide what becomes memory. If you run a local model, it can search the notes and suggest which ones to include, and the two thousand stay home. You choose not only which AI to use, but what it gets to know.
 
 [The full walkthrough](docs/SECOND-BRAIN.md) shows every step.
 
@@ -99,7 +99,7 @@ The first goes to Claude, which drafts. The second goes to ChatGPT, which critic
 
 ### Let your AI do it
 
-Open an agent that can work with files on your computer, such as Codex or Claude Code, and paste this:
+Open an AI that can work with files on your computer, such as Codex or Claude Code, and paste this:
 
 ```text
 Set up a portable context folder for me, using
