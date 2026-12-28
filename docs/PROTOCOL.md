@@ -28,9 +28,9 @@ An agent reads the rules, then the profile, then one project: manifest, state, m
 
 A **context packet** is one text that carries a project to a tool that cannot, or should not, open the folder. It holds the rules, the profile, the manifest, the state, the memory, the open handoffs, and only the notes the person names.
 
-- It lists everything it includes, so the person can check before sending.
+- It lists everything it includes. The person checks both the list and the text before sending; memory and open handoffs may contain summaries of other sources.
 - It tells the agent to ask for what is missing instead of guessing.
-- Anything the manifest marks "Never send out" stays out.
+- Anything the manifest marks "Never send out" must stay out. The helper does not enforce this boundary automatically; the person must check it.
 - It is a copy for one use. The answer comes back as a handoff, and the packet can be thrown away.
 
 ## 4. Outputs
