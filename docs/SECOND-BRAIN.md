@@ -32,7 +32,7 @@ python3 oic.py packet ~/context sleep-talk \
   > packet.md
 ```
 
-Open `packet.md`. The list at the top says exactly what is about to leave your computer. The script refuses to build it if it finds something that looks like a key or token, but it cannot tell what is private: that check is yours.
+Open `packet.md` and review the list and the text before sending it. The script refuses to build it if it finds something that looks like a key or token, but it cannot tell what is private: that check is yours.
 
 Paste it into the first AI and work on the draft. At the end, say "hand off".
 
@@ -46,13 +46,13 @@ This creates an empty handoff and prints its path. Paste the AI's answer in it, 
 
 An agent that can open the context folder does this step by itself.
 
-## 4. Ask someone who hasn't seen the notes
+## 4. Ask another AI for feedback
 
 ```bash
 python3 oic.py packet ~/context sleep-talk ~/notes/talks/sleep-draft.md > packet.md
 ```
 
-The second AI knows the goal, your decisions and the draft. It has not seen your study notes, so it reads the talk more like the audience will.
+The second packet does not automatically include the original study-note files, but it still contains the project's memory and any open handoffs, which may summarise those notes or the first AI's reasoning. For a genuinely independent read, send just the draft and a short brief you have reviewed. Check the text of any packet before sharing it.
 
 ## 5. Decide
 
